@@ -1,0 +1,98 @@
+{
+  "defaults": {
+    "eps_abs": 1e-4,
+    "eps_rel": 1e-4,
+    "timeout_sec": 120.0,
+    "repeats": 1
+  },
+  "problems": [
+    {
+      "name": "ackley6d",
+      "category": "unconstrained",
+      "dim": 6,
+      "reference_f": 0.0,
+      "posce_test": "ackley6d",
+      "ibex_mbx": "bench/mbx/ackley6d.mbx"
+    },
+    {
+      "name": "rosenbrock10d",
+      "category": "unconstrained",
+      "dim": 10,
+      "reference_f": 0.0,
+      "posce_test": "rosenbrock10d",
+      "ibex_mbx": "bench/mbx/rosenbrock10d.mbx"
+    },
+    {
+      "name": "griewank8d",
+      "category": "unconstrained",
+      "dim": 8,
+      "reference_f": 0.0,
+      "posce_test": "griewank8d",
+      "ibex_mbx": "bench/mbx/griewank8d.mbx"
+    },
+    {
+      "name": "shubert5d",
+      "category": "unconstrained",
+      "dim": 5,
+      "reference_f": -570216.1925,
+      "posce_test": "shubert5d",
+      "ibex_mbx": "bench/mbx/shubert5d.mbx"
+    },
+    {
+      "name": "g06",
+      "category": "constrained",
+      "dim": 2,
+      "posce_test": "g06",
+      "ibex_mbx": "bench/mbx/g06.mbx",
+      "reference_f": -6961.81387558
+    },        
+    {
+      "name": "g07",
+      "category": "constrained",
+      "dim": 10,
+      "reference_f": 24.3062091,
+      "posce_test": "g07",
+      "ibex_mbx": "bench/mbx/g07.mbx"
+    },
+    {
+      "name": "g08",
+      "category": "constrained",
+      "dim": 2,
+      "posce_test": "g08",
+      "ibex_mbx": "bench/mbx/g08.mbx",
+      "reference_f": -0.095825041418
+    },
+    {
+      "name": "g09",
+      "category": "constrained",
+      "dim": 7,
+      "reference_f": 680.6300573,
+      "posce_test": "g09",
+      "ibex_mbx": "bench/mbx/g09.mbx"
+    },
+    {
+      "name": "g10",
+      "category": "constrained",
+      "dim": 8,
+      "reference_f": 7049.2480207,
+      "posce_test": "g10",
+      "ibex_mbx": "bench/mbx/g10.mbx"
+    },
+    {
+      "name": "rastrigin10d",
+      "category": "unconstrained",
+      "dim": 10,
+      "posce_test": "rastrigin10d",
+      "ibex_mbx": "bench/mbx/rastrigin10d.mbx",
+      "reference_f": 0.0
+    },
+    {
+      "name": "schwefel5d",
+      "category": "unconstrained",
+      "dim": 5,
+      "posce_test": "schwefel5d",
+      "ibex_mbx": "bench/mbx/schwefel5d.mbx",
+      "reference_f": 0.0
+    }
+  ]
+}

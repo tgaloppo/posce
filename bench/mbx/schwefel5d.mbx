@@ -1,0 +1,17 @@
+variables
+  x0 in [-500, 500];
+  x1 in [-500, 500];
+  x2 in [-500, 500];
+  x3 in [-500, 500];
+  x4 in [-500, 500];
+
+minimize
+  418.9829*5
+  - (x0*sin(sqrt(sqrt((x0)^2 + 1e-12)))
+   + x1*sin(sqrt(sqrt((x1)^2 + 1e-12)))
+   + x2*sin(sqrt(sqrt((x2)^2 + 1e-12)))
+   + x3*sin(sqrt(sqrt((x3)^2 + 1e-12)))
+   + x4*sin(sqrt(sqrt((x4)^2 + 1e-12))));
+
+constraints
+end

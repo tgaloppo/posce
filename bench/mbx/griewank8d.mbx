@@ -1,0 +1,15 @@
+Variables
+  x1 in [-590, 610]; x2 in [-590, 610]; x3 in [-590, 610]; x4 in [-590, 610];
+  x5 in [-590, 610]; x6 in [-590, 610]; x7 in [-590, 610]; x8 in [-590, 610];
+
+minimize
+  1 + (x1^2 + x2^2 + x3^2 + x4^2 + x5^2 + x6^2 + x7^2 + x8^2) / 4000
+  - cos(x1)
+    * cos(x2 / sqrt(2))
+    * cos(x3 / sqrt(3))
+    * cos(x4 / sqrt(4))
+    * cos(x5 / sqrt(5))
+    * cos(x6 / sqrt(6))
+    * cos(x7 / sqrt(7))
+    * cos(x8 / sqrt(8));
+    
